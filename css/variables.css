@@ -1,0 +1,9 @@
+/* Paleta da Rafaelle: verde-sálvia e rosa das artes */
+:root {
+  --brand: #5b8c78; --brand-strong: #4c7665; --brand-deep: #3c5c4f; --gold: #f6e3e6; --accent: #a5c0b5; --wine: #192722; --wine-deep: #121c18;
+  --bg-1: #fdfafa; --bg-2: #fbf2f4; --bg-3: #f8e9eb; --bg-4: #4c7665; --bg-5: #436859; --bg-6: #3c5c4f; --bg-7: #2e463c;
+  --text: #242b28; --text-muted: #56635e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9ebee; --line: #faf1f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
